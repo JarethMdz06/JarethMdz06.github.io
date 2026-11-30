@@ -1,0 +1,392 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NoteDesk, aplicación de escritorio para organizar tareas, notas y archivos en Windows.">
+
+    <title>NoteDesk | Organiza tu día</title>
+
+    <style>
+        :root {
+            --background: #0f1117;
+            --surface: #191c26;
+            --primary: #818cf8;
+            --text: #f8fafc;
+            --muted: #a1a8b8;
+            --border: #2b3040;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 22px 8%;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        nav a {
+            color: var(--muted);
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        .hero {
+            padding: 110px 20px;
+            text-align: center;
+            background: radial-gradient(
+                ellipse at top,
+                #242344,
+                var(--background) 70%
+            );
+        }
+
+        .platform {
+            display: inline-block;
+            padding: 7px 18px;
+            border: 1px solid var(--border);
+            border-radius: 30px;
+            color: var(--primary);
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: clamp(48px, 8vw, 80px);
+            letter-spacing: -3px;
+            line-height: 1.2;
+        }
+
+        .hero h2 {
+            font-size: 25px;
+            font-weight: 400;
+            margin: 20px 0;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: var(--muted);
+            font-size: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 35px;
+            background: var(--primary);
+            color: #10121b;
+            text-decoration: none;
+            padding: 13px 28px;
+            border-radius: 9px;
+            font-weight: 600;
+        }
+
+        .button:hover {
+            background: #a5b4fc;
+        }
+
+        section {
+            max-width: 1150px;
+            margin: auto;
+            padding: 65px 25px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .section-description {
+            text-align: center;
+            color: var(--muted);
+            margin-bottom: 40px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 28px;
+        }
+
+        .card h3 {
+            color: var(--primary);
+            margin-bottom: 12px;
+            font-size: 20px;
+        }
+
+        .card p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .information {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 35px;
+        }
+
+        .information h2 {
+            margin-bottom: 16px;
+        }
+
+        .information p {
+            color: var(--muted);
+            margin-bottom: 15px;
+        }
+
+        a {
+            color: var(--primary);
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 40px 20px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        footer a {
+            margin: 8px;
+            display: inline-block;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            .hero {
+                padding: 75px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">NoteDesk</div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#funciones">Funciones</a>
+            <a href="#google-drive">Google Drive</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="hero" id="inicio">
+
+            <span class="platform">
+                Aplicación de escritorio para Windows
+            </span>
+
+            <h1>NoteDesk</h1>
+
+            <h2>Organiza tu día. Simplifica tu trabajo.</h2>
+
+            <p>
+                Administra tus tareas, crea notas de escritorio,
+                establece prioridades y organiza tus archivos
+                desde una sola aplicación.
+            </p>
+
+            <a class="button" href="#funciones">
+                Conoce NoteDesk
+            </a>
+
+        </div>
+
+        <section id="funciones">
+
+            <h2 class="section-title">
+                Diseñada para tu productividad
+            </h2>
+
+            <p class="section-description">
+                Herramientas para organizar tus actividades diarias.
+            </p>
+
+            <div class="features">
+
+                <article class="card">
+                    <h3>Gestión de tareas</h3>
+                    <p>
+                        Crea, administra y organiza tus actividades
+                        mediante títulos, descripciones y categorías.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Notas de escritorio</h3>
+                    <p>
+                        Mantén tus tareas importantes visibles
+                        mediante ventanas flotantes personalizables.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Prioridades</h3>
+                    <p>
+                        Clasifica tus actividades de acuerdo
+                        con su importancia.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Gestión de fechas</h3>
+                    <p>
+                        Organiza tus actividades mediante
+                        fechas de inicio y finalización.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Google Drive</h3>
+                    <p>
+                        Conecta tu cuenta de Google para almacenar
+                        y organizar los archivos de tus tareas.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Personalización</h3>
+                    <p>
+                        Adapta la apariencia de tus notas
+                        a tus preferencias de trabajo.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section id="google-drive">
+
+            <div class="information">
+
+                <h2>Integración con Google Drive</h2>
+
+                <p>
+                    NoteDesk permite conectar voluntariamente
+                    una cuenta de Google mediante OAuth 2.0.
+                </p>
+
+                <p>
+                    La aplicación utiliza el permiso drive.file
+                    para crear, consultar y administrar archivos
+                    y carpetas autorizados para NoteDesk.
+                </p>
+
+                <p>
+                    NoteDesk no solicita acceso completo a todos
+                    los archivos de Google Drive del usuario.
+                </p>
+
+                <p>
+                    Los usuarios pueden revocar los permisos
+                    otorgados desde la configuración de seguridad
+                    de su cuenta de Google.
+                </p>
+
+                <a href="https://myaccount.google.com/connections">
+                    Administrar conexiones de Google
+                </a>
+
+                <br><br>
+
+                <a href="privacy.html">
+                    Consultar política de privacidad
+                </a>
+
+            </div>
+
+        </section>
+
+        <section id="contacto">
+
+            <div class="information">
+
+                <h2>Contacto y soporte</h2>
+
+                <p>
+                    Para consultas, soporte técnico, comentarios
+                    o solicitudes relacionadas con la privacidad,
+                    puedes comunicarte mediante el siguiente correo:
+                </p>
+
+                <a href="mailto:jarethmendez06@gmail.com">
+                    jarethmendez06@gmail.com
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>© 2026 NoteDesk. Todos los derechos reservados.</p>
+
+        <p>Aplicación de escritorio para Windows.</p>
+
+        <br>
+
+        <a href="privacy.html">Política de privacidad</a>
+        <a href="terms.html">Condiciones del servicio</a>
+        <a href="#contacto">Contacto</a>
+
+    </footer>
+
+</body>
+</html>
