@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Política de privacidad | NoteDesk</title>
+
+    <style>
+        :root {
+            --background: #0f1117;
+            --surface: #191c26;
+            --primary: #818cf8;
+            --text: #f8fafc;
+            --muted: #a1a8b8;
+            --border: #2b3040;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        header {
+            padding: 20px 8%;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        main {
+            max-width: 950px;
+            margin: 50px auto;
+            padding: 40px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 22px;
+            margin-top: 35px;
+        }
+
+        p, li {
+            color: var(--muted);
+        }
+
+        a {
+            color: var(--primary);
+        }
+
+        .date {
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .notice {
+            padding: 20px;
+            background: #202239;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+        }
+
+        footer {
+            padding: 35px;
+            text-align: center;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        footer a {
+            margin: 10px;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                margin: 20px 12px;
+                padding: 22px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a class="logo" href="index.html">NoteDesk</a>
+        <a href="index.html">Volver al inicio</a>
+    </header>
+
+    <main>
+
+        <h1>Política de privacidad</h1>
+
+        <p class="date">
+            Última actualización: 30 de noviembre de 2026
+        </p>
+
+        <p>
+            NoteDesk es una aplicación de escritorio para Windows
+            diseñada para facilitar la organización de tareas,
+            notas y archivos personales.
+        </p>
+
+        <p>
+            Esta política describe cómo NoteDesk accede, utiliza,
+            almacena y protege la información de sus usuarios.
+        </p>
+
+        <h2>1. Información que utiliza la aplicación</h2>
+
+        <p>
+            NoteDesk puede procesar información proporcionada
+            directamente por el usuario, incluyendo:
+        </p>
+
+        <ul>
+            <li>Títulos y descripciones de tareas.</li>
+            <li>Categorías y prioridades.</li>
+            <li>Fechas de inicio y finalización.</li>
+            <li>Preferencias de personalización.</li>
+            <li>Archivos adjuntos seleccionados por el usuario.</li>
+        </ul>
+
+        <h2>2. Integración con Google Drive</h2>
+
+        <p>
+            NoteDesk permite conectar voluntariamente una cuenta
+            de Google mediante el protocolo OAuth 2.0.
+        </p>
+
+        <p>
+            La aplicación utiliza exclusivamente el siguiente
+            permiso para su integración con Google Drive:
+        </p>
+
+        <div class="notice">
+            <code>
+                https://www.googleapis.com/auth/drive.file
+            </code>
+        </div>
+
+        <p>
+            Este permiso permite acceder a los archivos y carpetas
+            creados por NoteDesk o autorizados específicamente
+            para su uso con la aplicación.
+        </p>
+
+        <p>
+            NoteDesk no solicita acceso completo al contenido
+            de Google Drive del usuario.
+        </p>
+
+        <h2>3. Uso de los datos de Google</h2>
+
+        <p>
+            Los datos obtenidos mediante la API de Google Drive
+            se utilizan para proporcionar las siguientes funciones:
+        </p>
+
+        <ul>
+            <li>Crear carpetas para organizar tareas.</li>
+            <li>Subir archivos seleccionados por el usuario.</li>
+            <li>Consultar archivos y sus metadatos.</li>
+            <li>Renombrar carpetas vinculadas a tareas.</li>
+            <li>Obtener enlaces a archivos y carpetas.</li>
+            <li>Enviar carpetas a la papelera cuando corresponda.</li>
+        </ul>
+
+        <p>
+            Los datos de Google no se utilizan para publicidad,
+            elaboración de perfiles comerciales ni entrenamiento
+            de modelos de inteligencia artificial.
+        </p>
+
+        <h2>4. Almacenamiento y seguridad</h2>
+
+        <p>
+            Los archivos enviados mediante la integración con
+            Google Drive se almacenan en la cuenta de Google
+            autorizada por el usuario.
+        </p>
+
+        <p>
+            NoteDesk no solicita ni almacena la contraseña
+            de la cuenta de Google.
+        </p>
+
+        <p>
+            La autorización se realiza mediante el navegador
+            utilizando los servicios de autenticación de Google.
+        </p>
+
+        <p>
+            La versión de producción está diseñada para almacenar
+            localmente los tokens de autorización mediante
+            mecanismos de almacenamiento cifrado.
+        </p>
+
+        <h2>5. Intercambio de información</h2>
+
+        <p>
+            NoteDesk no vende ni comercializa los datos obtenidos
+            mediante la API de Google Drive.
+        </p>
+
+        <p>
+            La información se transmite a los servicios de Google
+            cuando es necesario para ejecutar las funciones
+            solicitadas por el usuario.
+        </p>
+
+        <p>
+            La información obtenida de Google no se comparte
+            con anunciantes, intermediarios de datos ni terceros
+            para finalidades comerciales independientes.
+        </p>
+
+        <h2>6. Conservación y eliminación de datos</h2>
+
+        <p>
+            Los archivos almacenados en Google Drive permanecen
+            en la cuenta del usuario hasta que sean eliminados
+            mediante las funciones correspondientes de NoteDesk
+            o directamente desde Google Drive.
+        </p>
+
+        <p>
+            Revocar el acceso de NoteDesk a Google no elimina
+            automáticamente los archivos previamente almacenados.
+        </p>
+
+        <p>
+            El usuario puede solicitar información o asistencia
+            relacionada con la eliminación de datos locales
+            y credenciales de autorización mediante el correo
+            de contacto indicado en esta política.
+        </p>
+
+        <h2>7. Revocación de permisos</h2>
+
+        <p>
+            El usuario puede retirar en cualquier momento
+            la autorización concedida a NoteDesk visitando:
+        </p>
+
+        <p>
+            <a href="https://myaccount.google.com/connections">
+                Administrar conexiones de la cuenta de Google
+            </a>
+        </p>
+
+        <p>
+            Después de revocar la autorización, NoteDesk deberá
+            obtener nuevamente el consentimiento del usuario
+            para continuar utilizando Google Drive.
+        </p>
+
+        <h2>8. Cumplimiento de las políticas de Google</h2>
+
+        <div class="notice">
+
+            <p>
+                El uso y la transferencia a cualquier otra
+                aplicación de la información recibida de las
+                API de Google por parte de NoteDesk se ajustarán
+                a la Política de datos de usuario de los
+                servicios de API de Google, incluidos los
+                requisitos de uso limitado.
+            </p>
+
+            <a href="https://developers.google.com/terms/api-services-user-data-policy">
+                Google API Services User Data Policy
+            </a>
+
+        </div>
+
+        <h2>9. Cambios en esta política</h2>
+
+        <p>
+            Esta política puede actualizarse para reflejar
+            cambios en las funciones de NoteDesk, sus prácticas
+            de privacidad o los requisitos aplicables.
+        </p>
+
+        <p>
+            La versión vigente estará disponible en el
+            sitio web oficial de NoteDesk.
+        </p>
+
+        <h2>10. Contacto</h2>
+
+        <p>
+            Responsable: Jareth Heriberto Flores Méndez.
+        </p>
+
+        <p>
+            Para consultas, solicitudes relacionadas con
+            datos personales o información sobre esta política,
+            puedes comunicarte mediante:
+        </p>
+
+        <p>
+            <a href="mailto:jarethmendez06@gmail.com">
+                jarethmendez06@gmail.com
+            </a>
+        </p>
+
+    </main>
+
+    <footer>
+
+        <p>© 2026 NoteDesk. Todos los derechos reservados.</p>
+
+        <a href="index.html">Inicio</a>
+        <a href="privacy.html">Privacidad</a>
+        <a href="terms.html">Condiciones del servicio</a>
+
+    </footer>
+
+</body>
+</html>
